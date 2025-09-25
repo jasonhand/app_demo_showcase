@@ -1,0 +1,15 @@
+{
+  "name": "app_demo_showcase",
+  "version": "1.0.0",
+  "description": "A modern, responsive web application showcasing the innovative projects built during the Advocacy AI Enablement Workshop. This portfolio website highlights the diverse range of AI-enabled applications created by our talented team.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.55.1"
+  }
+}
